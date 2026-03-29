@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+// Ajusta la ruta de importación si tu estructura de carpetas es ligeramente distinta
+import { SimulatorDashboardComponent } from './simulator-dashboard/simulator-dashboard'; 
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  // Reemplazamos RouterOutlet por nuestro componente
+  imports: [SimulatorDashboardComponent], 
   templateUrl: './app.html',
-  styleUrl: './app.css',
+  styleUrls: ['./app.css']
 })
 export class App {
-  protected readonly title = signal('dashboard-control');
+  title = 'dashboard-control';
 }

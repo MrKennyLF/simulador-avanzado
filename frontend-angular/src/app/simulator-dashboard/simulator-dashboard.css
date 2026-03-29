@@ -1,0 +1,61 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #1e1e1e;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+  padding: 1rem 2rem;
+  background-color: #2d2d30;
+  border-bottom: 2px solid #007acc;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.simulation-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.canvas-wrapper {
+  flex: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #121212;
+  border-right: 1px solid #3e3e42;
+}
+
+/* El lienzo debe comportarse responsivamente */
+canvas {
+  max-width: 100%;
+  max-height: 100%;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.control-panel {
+  flex: 1;
+  padding: 2rem;
+  background-color: #252526;
+  min-width: 300px;
+}
+
+.control-group {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="range"] {
+  width: 100%;
+  cursor: pointer;
+}

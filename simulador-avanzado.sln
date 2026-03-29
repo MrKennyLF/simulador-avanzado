@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "core-unity", "core-unity", "{90F17B53-C0C4-8D58-9EEA-E4F9F4324DE3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SimulationCore", "SimulationCore", "{4E7A94D6-ACE4-B635-2858-FA03AE8A7930}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "core-unity\SimulationCore\Assembly-CSharp.csproj", "{BFF8AB5A-B57B-4ED9-56C6-D975C3C9753B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFF8AB5A-B57B-4ED9-56C6-D975C3C9753B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFF8AB5A-B57B-4ED9-56C6-D975C3C9753B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFF8AB5A-B57B-4ED9-56C6-D975C3C9753B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFF8AB5A-B57B-4ED9-56C6-D975C3C9753B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4E7A94D6-ACE4-B635-2858-FA03AE8A7930} = {90F17B53-C0C4-8D58-9EEA-E4F9F4324DE3}
+		{BFF8AB5A-B57B-4ED9-56C6-D975C3C9753B} = {4E7A94D6-ACE4-B635-2858-FA03AE8A7930}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {177F5618-C506-4DCA-B0AB-2190932DADED}
+	EndGlobalSection
+EndGlobal
