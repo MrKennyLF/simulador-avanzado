@@ -3,8 +3,11 @@ frontend-angular/node_modules/
 frontend-angular/dist/
 
 # Unity
-core-unity/[Ll]ibrary/
-core-unity/[Tt]emp/
-core-unity/[Oo]bj/
-core-unity/[Bb]uild/
-core-unity/[Ll]ogs/
+core-unity/*/[Ll]ibrary/
+core-unity/*/[Tt]emp/
+core-unity/*/[Oo]bj/
+core-unity/*/[Bb]uild/
+core-unity/*/[Bb]uilds/
+core-unity/*/[Ll]ogs/
+core-unity/**/*.csproj
+core-unity/**/*.sln
